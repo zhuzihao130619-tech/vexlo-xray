@@ -1,0 +1,5 @@
+:{$PORT} {
+	@ws path /vless
+	reverse_proxy @ws 127.0.0.1:10000
+	respond "ok" 200
+}
